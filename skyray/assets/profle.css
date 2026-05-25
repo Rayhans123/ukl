@@ -1,0 +1,111 @@
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container utama */
+.profile-container {
+    background: #fff;
+    padding: 30px;
+    width: 315px;
+    height: 70px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Judul */
+h2 {
+    width: 10px;
+    height: 10px;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #000000;
+
+}
+
+/* Text */
+p {
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+/* Label */
+label {
+    font-weight: bold;
+    font-size: 20px;
+    color: #ffffff;
+}
+
+/* Input */
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #ff1493;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input[type="password"]:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px #ff1493;
+}
+
+/* Tombol */
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(#ff1493,#f7007b );
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+/* Link kembali */
+a {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Pesan sukses */
+.success {
+    background: #d4edda;
+    color: #155724;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.box-ganti-password {
+    background: #FF69B4;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    padding: 40px;
+    width: 400px;
+    margin: 100px auto;
+}
